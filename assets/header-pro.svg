@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220">
+<style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif;fill:#e6edf3}
+.in{animation:in .9s cubic-bezier(.16,1,.3,1) both}@keyframes in{from{opacity:0;transform:translateY(22px)}}
+.bd{stroke-dasharray:12 88;animation:bd 7s linear infinite}@keyframes bd{to{stroke-dashoffset:-100}}
+.au{animation:au 9s ease-in-out infinite alternate}@keyframes au{to{transform:translate(180px,30px)}}
+.sh{animation:sh 6s ease-in-out infinite}@keyframes sh{0%,55%{transform:translateX(-300px)}100%{transform:translateX(1000px)}}
+.dr{stroke-dasharray:100;animation:dr 2s ease-out both}@keyframes dr{from{stroke-dashoffset:100}}
+.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
+.l{stroke-dasharray:140 60;animation:l 3s linear infinite}@keyframes l{to{stroke-dashoffset:-200}}.ty{transform:translateX(340px);animation:ty 1.8s steps(12) both}@keyframes ty{from{transform:none}}.r{animation:c 9s infinite both}@keyframes c{0%{opacity:0}5%,28%{opacity:1}33%,100%{opacity:0}}.o{animation:f 6s ease-in-out infinite alternate}@keyframes f{to{transform:translate(30px,25px)}}</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="800" y1="0" y2="0"><stop stop-color="#58a6ff"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#f778ba"/></linearGradient></defs>
+<radialGradient id="a"><stop stop-color="#58a6ff" stop-opacity=".22"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="z"><stop stop-color="#f778ba" stop-opacity=".18"/><stop offset="1" stop-color="#f778ba" stop-opacity="0"/></radialGradient>
+<linearGradient id="s"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="800" height="220" rx="14"/></clipPath>
+<rect width="800" height="220" rx="14" fill="#0d1117"/>
+<g clip-path="url(#c)"><ellipse class="au" cx="180" cy="40" rx="260" ry="150" fill="url(#a)"/><ellipse class="au" cx="520" cy="180" rx="260" ry="150" fill="url(#z)" style="animation-delay:-5s"/></g>
+<circle class="o" cx="640" cy="60" r="45" fill="#58a6ff" opacity=".35" style="animation-duration:4s"/><circle class="o" cx="720" cy="150" r="30" fill="#3fb950" opacity=".35" style="animation-duration:5s"/><circle class="o" cx="560" cy="170" r="18" fill="#f778ba" opacity=".35" style="animation-duration:6s"/><circle class="o" cx="750" cy="45" r="14" fill="#ffa657" opacity=".35" style="animation-duration:7s"/><text x="40" y="55" font-size="18" style='fill:#3fb950' >Hi there 👋  I’m</text><text x="40" y="110" font-size="48" style='fill:url(#g)' font-weight="bold">Archit Nidhi</text><rect x="36" y="66" width="330" height="56" fill="#0d1117" class="ty"/><g class="r" style="animation-delay:0s;opacity:1"><text x="40" y="155" font-size="24" style='fill:#58a6ff' >Senior Software Developer</text></g><g class="r" style="animation-delay:3s;opacity:0"><text x="40" y="155" font-size="24" style='fill:#3fb950' >Full-Stack Developer</text></g><g class="r" style="animation-delay:6s;opacity:0"><text x="40" y="155" font-size="24" style='fill:#f778ba' >Backend Developer</text></g><text x="40" y="192" font-size="14" style='fill:#8b949e' >Bengaluru, India  •  Node.js · .NET Core · React · Angular</text>
+<g clip-path="url(#c)" style="pointer-events:none"><g class="sh"><path d="M60 0H200L140 220H0Z" fill="url(#s)"/></g></g>
+<rect class="bd" x="2" y="2" width="796" height="216" rx="13" pathLength="100" fill="none" stroke="url(#g)" stroke-width="3"/></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 210" width="800" height="210">
+<style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif;fill:#e6edf3}
+.in{animation:in .9s cubic-bezier(.16,1,.3,1) both}@keyframes in{from{opacity:0;transform:translateY(22px)}}
+.bd{stroke-dasharray:12 88;animation:bd 7s linear infinite}@keyframes bd{to{stroke-dashoffset:-100}}
+.au{animation:au 9s ease-in-out infinite alternate}@keyframes au{to{transform:translate(180px,30px)}}
+.sh{animation:sh 6s ease-in-out infinite}@keyframes sh{0%,55%{transform:translateX(-300px)}100%{transform:translateX(1000px)}}
+.dr{stroke-dasharray:100;animation:dr 2s ease-out both}@keyframes dr{from{stroke-dashoffset:100}}
+.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
+.l{stroke-dasharray:140 60;animation:l 3s linear infinite}@keyframes l{to{stroke-dashoffset:-200}}</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="800" y1="0" y2="0"><stop stop-color="#58a6ff"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#f778ba"/></linearGradient></defs>
+<radialGradient id="a"><stop stop-color="#58a6ff" stop-opacity=".22"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="z"><stop stop-color="#f778ba" stop-opacity=".18"/><stop offset="1" stop-color="#f778ba" stop-opacity="0"/></radialGradient>
+<linearGradient id="s"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="800" height="210" rx="14"/></clipPath>
+<rect width="800" height="210" rx="14" fill="#0d1117"/>
+<g clip-path="url(#c)"><ellipse class="au" cx="180" cy="40" rx="260" ry="150" fill="url(#a)"/><ellipse class="au" cx="520" cy="170" rx="260" ry="150" fill="url(#z)" style="animation-delay:-5s"/></g>
+<text x="24" y="36" font-size="20" style='fill:url(#g)' font-weight="bold">Education &amp; Certifications</text><path class="l" d="M24 50H776" stroke="url(#g)" stroke-width="3" fill="none"/><g class="in" style="animation-delay:0.0s"><text x="24" y="86" font-size="16" style='fill:#58a6ff' >🎓 B.E. Computer Science &amp; Engineering, VTU (2020 – 2024)</text></g><g class="in" style="animation-delay:0.2s"><text x="24" y="120" font-size="16" style='fill:#3fb950' >☁️ AWS Cloud Foundations</text></g><g class="in" style="animation-delay:0.4s"><text x="24" y="154" font-size="16" style='fill:#f778ba' >🤖 Infosys Springboard AI &amp; ML</text></g><g class="in" style="animation-delay:0.6000000000000001s"><text x="24" y="188" font-size="16" style='fill:#ffa657' >⭐ HackerRank 5★</text></g>
+<g clip-path="url(#c)" style="pointer-events:none"><g class="sh"><path d="M60 0H200L140 210H0Z" fill="url(#s)"/></g></g>
+<rect class="bd" x="2" y="2" width="796" height="206" rx="13" pathLength="100" fill="none" stroke="url(#g)" stroke-width="3"/></svg>
